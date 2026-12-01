@@ -69,21 +69,21 @@ export default function App() {
   const hasContent = Boolean(medicationsText.trim() || patientContext.trim() || result || error);
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F8FAFC] text-slate-900">
+    <div className="min-h-screen flex flex-col bg-[#F5F9F8] text-[#0F2926]">
       <Header onReset={handleReset} hasContent={hasContent} />
 
       <main className="flex-1 mx-auto w-full max-w-[1360px] px-4 py-8 sm:px-6 lg:px-8">
         <section id="phan-tich" className="scroll-mt-20">
           <div className="mb-8 max-w-3xl">
-            <div className="mb-2 flex flex-wrap items-center gap-2 text-xs sm:text-sm text-slate-600">
-              <span className="font-semibold text-slate-800">Đào Thanh Trúc</span>
-              <span className="text-slate-300" aria-hidden="true">·</span>
+            <div className="mb-2 flex flex-wrap items-center gap-2 text-xs sm:text-sm text-[#47635F]">
+              <span className="font-semibold text-[#0D7A6F]">Đào Thanh Trúc</span>
+              <span className="text-[#B8CEC8]" aria-hidden="true">·</span>
               <span className="font-mono tabular-nums">MSSV: 26250001</span>
             </div>
-            <h1 className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 text-balance">
+            <h1 className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-[#0F2926] text-balance">
               Trợ lý Tra cứu & Cảnh báo Tương tác Thuốc
             </h1>
-            <p className="mt-2 text-sm sm:text-base text-slate-600 leading-relaxed">
+            <p className="mt-2 text-sm sm:text-base text-[#47635F] leading-relaxed">
               Công cụ hỗ trợ sinh viên Dược rà soát tương tác thuốc tiềm ẩn theo vai trò dược sĩ lâm sàng, phân tầng mức độ nghiêm trọng và giải thích cơ chế dược lý.
             </p>
           </div>
@@ -113,8 +113,8 @@ export default function App() {
         <ClinicalReferenceSection />
       </main>
 
-      <footer className="border-t border-slate-200 bg-white mt-12">
-        <div className="mx-auto max-w-[1360px] px-4 py-5 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs text-slate-500">
+      <footer className="border-t border-[#D5E4DF] bg-white mt-12">
+        <div className="mx-auto max-w-[1360px] px-4 py-5 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs text-[#526E6A]">
           <span>Trợ lý Tra cứu & Cảnh báo Tương tác Thuốc · Học liệu hỗ trợ sinh viên Dược</span>
           <span>Chỉ phục vụ mục đích học tập và tham khảo chuyên môn</span>
         </div>
