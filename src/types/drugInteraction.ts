@@ -1,28 +1,13 @@
 export type SeverityLevel = 'Nhẹ' | 'Trung bình' | 'Nghiêm trọng';
 
-export interface NormalizedDrug {
-  inputName: string;
-  genericName: string;
-  pharmacologicalClass: string;
-}
+export type ChatRole = 'user' | 'model';
 
-export interface DrugInteractionItem {
+export interface ChatMessage {
   id: string;
-  drugA: string;
-  drugB: string;
-  severity: SeverityLevel;
-  mechanismType: string;
-  mechanismExplanation: string;
-  clinicalConsequence: string;
-  managementRecommendation: string;
-}
-
-export interface InteractionAnalysisResult {
-  normalizedDrugs: NormalizedDrug[];
-  overallRiskSummary: string;
-  interactions: DrugInteractionItem[];
-  studyNotes: string[];
-  medicalDisclaimer: string;
+  role: ChatRole;
+  content: string;
+  timestamp: string;
+  isError?: boolean;
 }
 
 export interface SampleClinicalCase {
@@ -32,4 +17,10 @@ export interface SampleClinicalCase {
   description: string;
   medicationsText: string;
   patientContext: string;
+}
+
+export interface QuickPromptItem {
+  id: string;
+  label: string;
+  prompt: string;
 }
